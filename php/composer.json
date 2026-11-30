@@ -1,7 +1,7 @@
 {
     "name": "apiverve/captchagenerator",
     "description": "Captcha Generator creates a new captcha on every call: distorted characters or a simple math question as a GIF or PNG, with the answer to check on your server. Add audio=true for a spoken version, the accessible alternative for visitors who can't see the image.",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
